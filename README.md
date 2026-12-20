@@ -1,7 +1,6 @@
 # Fashion Retail ETL Pipeline
 
-A modular end-to-end ETL (Extract, Transform, Load) pipeline built in Python to scrape product data from a fashion retail catalog, clean and standardize the dataset, and load the processed output into multiple storage targets (CSV, Google Sheets, and PostgreSQL).
-Developed as the final submission for the Belajar Fundamental Pemrosesan Data course under the Coding Camp 2026 — Data Science Cohort (Dicoding Indonesia), achieving a 5/5 review rating.
+A modular end-to-end ETL (Extract, Transform, Load) pipeline built in Python to scrape product data from [Fashion Studio](https://fashion-studio.dicoding.dev) (a mock fashion retail catalog), clean and standardize the dataset, and load the processed output into multiple storage targets (CSV, Google Sheets, and PostgreSQL). Developed as the final submission for the Belajar Fundamental Pemrosesan Data course under the Coding Camp 2026 — Data Science Cohort (Dicoding Indonesia), achieving a 5/5 review rating.
 
 ## Project Structure
 ```text
